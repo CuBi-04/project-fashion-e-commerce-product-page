@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fashion E-Commerce Product Page</title>
+</head>
+<style>
+    #container{
+        display: flex;
+        padding: 0;
+        margin: 0;
+        width: 100%;
+        height: 100vh;
+    }
+    .left-content {
+        flex: 50%;
+        display: flex;
+    }
+    .right-content{
+        flex: 50%;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+
+        
+    }
+    .anh-1{
+        height: 100vh;
+        background-size: cover;
+        flex-grow: 2;
+    }
+    .div-2{
+        height: 100%;
+        background-size: cover;
+        margin-bottom: 5px;
+        flex-grow: 1;
+        display: flex;
+        flex-direction: column;
+    }
+    .anh-2{
+        height: 25%;
+        background-size: cover;
+        margin-bottom: 5px;
+        flex-grow: 1;
+    }
+    #card{
+        width: 25px;
+        height: 25px;
+        background-size: cover;
+        display: inline-block;
+        margin-top: 10px;
+    }
+    .begin{
+        display: flex;
+        gap: 10px;
+        height: 20%;
+        width: 600px;
+        padding-right: 50px;
+        justify-content: flex-end;
+    }
+    .content{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        padding-right: 50px;
+        height: 80%;
+        width: 600px;
+        align-items: flex-end;
+    }
+    .cackhoi{
+        display: flex;
+    }
+    .trongkhoi{
+        margin:3px;
+        font-size: 14px;
+        padding:12px;
+        width: 16px;
+        height: 16px;
+        border: 1px solid #000000;
+    }
+
+
+</style>
+<body>
+    <div id="container">
+        <div class="left-content">
+            <div class="anh-1" style="background-image: url(images/image1.png);"></div>
+            <div class="div-2">
+            <div class="anh-2 " style="background-image: url(images/image2.png);"></div>
+            <div class="anh-2 " style="background-image: url(images/image3.png);"></div>
+            <div class="anh-2 " style="background-image: url(images/image4.png);"></div>
+            <div class="anh-2 " style="background-image: url(images/image5.png);"></div>
+            </div>   
+        </div>
+        <div class="right-content">
+            <div class="begin">
+                <p>BEGIN SESSION <div id="card" style="background-image:url(images/Card.png);"></div></p>
+            </div>
+            <div class="content">
+                <P style="font-size: 32px;">TRACK BUTTONS</P>
+                <p style="font-size: 22px;">$199,999</p>
+                <p style="font-size: 14px; color:#828282">IVORY WHITE|7272/337</p>
+                <p style="font-size: 14px; line-height:18px;text-align: right;">We work with our suppliers, workers,unions and international bodies to develop a supply chain where human rights are promoted and respected, contributing to the United Nations Sustainable Development Goals. </p>
+                <div class="cackhoi">
+                    <div class="trongkhoi">EP</div>
+                    <div class="trongkhoi">P</div>
+                    <div class="trongkhoi">M</div>
+                    <div class="trongkhoi">G</div>
+                    <div class="trongkhoi">EG</div>
+                </div>
+                <p style="font-size: 12px; text-decoration: underline;">SIZE GUIDE</p>
+                <button style="font-size: 18px; padding-left: 115px; padding-right: 115px;padding-top: 22px; padding-bottom: 22px; background-color: black; color: white;">ADD TO BAG</button>
+                <p style="font-size: 12px;line-height:15px">ADD TO FAVORITES <br>CALCULATE SHIPPING AND DELIVERY</p>
+        
+
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
